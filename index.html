@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hammad Zahoor Dashboard</title><link rel="stylesheet" href="/style.css"></head><body>
+<div id="auth" class="auth"><div class="auth-card"><div class="logo">Hammad<span>Zahoor</span></div>
+<div id="loginPane"><h1>Welcome back</h1><p>Sign in to your Hammad Zahoor dashboard.</p><form id="login"><input id="le" type="email" placeholder="Email" required><input id="lp" type="password" placeholder="Password" required><button>Sign in</button><small id="lerr"></small></form><p class="switch">New here? <a onclick="pane('signup')">Create account</a></p></div>
+<div id="signupPane" class="hidden"><h1>Create account</h1><p>Create your Hammad Zahoor account.</p><form id="signup"><input id="sn" placeholder="Full name" required><input id="se" type="email" placeholder="Email" required><input id="sp" type="password" minlength="8" placeholder="Password (8+ characters)" required><button>Create account</button><small id="serr"></small></form><p class="switch">Already registered? <a onclick="pane('login')">Sign in</a></p></div>
+</div></div>
+<div id="app" class="hidden"><aside><div class="logo">Hammad<span>Zahoor</span></div><nav><a data-page="overview" class="active">Overview</a><a data-page="projects">Projects</a><a data-page="tasks">Tasks</a><a data-page="messages">Messages</a><a data-page="profile">Profile</a><a data-page="settings">Settings</a></nav><button id="logout">Log out</button></aside>
+<main><header><div><h1 id="heading">Overview</h1><p id="sub">Your personal dashboard</p></div><div class="avatar" id="avatar">U</div></header>
+<section id="content"></section></main></div>
+<script src="/app.js"></script></body></html>
